@@ -1,12 +1,6 @@
 ## Experiences
 
 
-### Tests
-
-To begin with, we'll do multiple choice only. The user is presented with a question in a coloured card, four answer buttons and one Continue button. The question will indicate whether there can be multiple answers or not.
-- Multiple answers: The user selects as many as they want by tapping and untapping the cards. The Continue button is only pressable if one or more is selected.
-- Single answer: The user selects a card. If they select another, then it switches. The Continue button is only pressable after an answer is selected.
-After the user presses Continue, the correct answer and mistakes are revealed, by highlighting the cards, a score is incremented, and the user presses Continue again to proceed to the next question.
 
 ## Content Entities
 
