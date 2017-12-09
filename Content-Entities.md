@@ -8,6 +8,18 @@ This is just a number (1-3). Every content element has a level. The user can fil
 
 This describes a category of knowledge that is under test.
 
+    /// A Course is a module that can be tested in the app.
+    class Course: Codable {
+        /// Each Course has a predefined named colour that is used as a visual cue throughout the app.
+        var Color: String
+        
+        /// The name of the course. Used in navigation.
+        var Name: String
+        
+        /// The level of the Course. Used to determine if the Course is applicable for testing based on the user's preferences.
+        var Level: Int
+    }
+
 ### Relationship
 
 This describes a relationship from one content entity to another.
