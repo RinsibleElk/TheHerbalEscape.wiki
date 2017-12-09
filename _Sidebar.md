@@ -3,6 +3,9 @@
 - [[Content Entities]]
 - [[Progress Entities]]
 
+[[Controllers]]
+- [[ProgressController]]
+
 [[Task List]]
 - [[New Name?]]
 - [[Logo]]
