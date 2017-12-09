@@ -23,7 +23,7 @@ After the user presses Continue, the correct answer and mistakes are revealed, b
 
 ## Content Entities
 
-The following are entities that exist as part of the content of the app.
+The following are concepts that exist as part of the content of the app.
 
 ### Level
 
@@ -44,4 +44,19 @@ This describes an entity that can be viewed in the Browser Experience.
 ### Question
 
 This describes how to present a relationship within a flashcard or test (the same question is used in both experiences, but with a different style of progression and user interaction).
+
+## Progress Entities
+
+The following are concepts that exist as part of progress tracking within the app. CoreData is used (with iCloud - if the user wants???) to persist user progress from one session to the next.
+
+### Progressable
+
+The basic unit of progress, this is keyed by:
+- Relationship
+- The name of the BaseEntity of that Relationship
+
+The information stored is:
+- The next date that this should be due to be shown to the user
+- How easy the user found it last time
+- How many times the user has indicated consecutively that they found it Very Easy.
 
