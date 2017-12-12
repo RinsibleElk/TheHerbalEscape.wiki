@@ -9,3 +9,4 @@
 [[Task List]]
 - [[New Name?]]
 - [[Logo]]
+- [[Company]]
