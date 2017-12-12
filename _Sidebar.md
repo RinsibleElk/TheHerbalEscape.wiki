@@ -10,3 +10,4 @@
 - [[New Name?]]
 - [[Logo]]
 - [[Company]]
+- [[Content Rights]]
