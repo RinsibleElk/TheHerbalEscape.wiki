@@ -1,0 +1,3 @@
+I've enrolled myself as an individual as an Apple developer, however you might prefer to pay the $100 yourselves and make a company to distribute this, plus there's this warning going on which I don't fully understand yet.
+
+"Please note: In order for your company name to be listed as the seller on the App Store, your company must be recognized as a legal entity in your country. Sole proprietors and single person companies located in countries where they are not recognized as legal entities will be enrolled and be listed for download under the enrollee’s personal legal name, if selected for distribution by Apple."
