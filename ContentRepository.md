@@ -1,0 +1,1 @@
+The content repository provides a query API to all content in the application. The data is all loaded into memory at start of day (though I may review this as content grows), and the content repository provides access to this content to all controllers that need it. There is just one of these in the application.
