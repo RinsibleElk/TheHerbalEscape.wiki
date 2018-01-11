@@ -12,7 +12,7 @@ Within the Browser the user can navigate through all the learnable content, as w
 
 The user is presented with a number (10 at a time? configurable in preferences?) of cards sequentially. Each card is coloured to indicate what the user is being asked to remember. The user can flip the card to reveal the answer by tapping it (and can flip back and forward any number of times). The user can swipe the card along the four axes to signal how easy they find this card (up = very easy, right = medium easy, down = medium hard, left = very hard). This progresses the user to the next card. When the user swipes the card, it animates off to be replaced by the next card, and an emoticon appears briefly on the edge where they swiped to, to show them the answer they gave. To make this more obvious to the user, particularly on first play, the user can also drag the card. The closer they move to one edge, the more opaque that edge's emoticon becomes. If they let go, the app will need to decide whether it counts as a swipe or not, and either snap it back to central or animate it off. Flashcards supports Undo, but not Redo.
 
-### Tests
+### Quiz
 
 To begin with, we'll do multiple choice only. The user is presented with a question in a coloured card, four answer buttons and one Continue button. The question will indicate whether there can be multiple answers or not.
 - Multiple answers: The user selects as many as they want by tapping and untapping the cards. The Continue button is only pressable if one or more is selected.
