@@ -5,6 +5,7 @@
 
 [[Controllers]]
 - [[ProgressController]]
+- [[ContentRepository]]
 
 [[Task List]]
 - [[New Name?]]
